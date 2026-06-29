@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="display_bg">#C7D69A</color>
+    <color name="display_text">#1B1B1B</color>
+    <color name="sci_button_bg">#1B2A52</color>
+    <color name="sci_button_text">#A9C6F0</color>
+    <color name="sci_button_text_amber">#F2A93B</color>
+    <color name="clear_bg">#D8403B</color>
+    <color name="clear_text">#FFFFFF</color>
+    <color name="op_bg">#2A2A2A</color>
+    <color name="op_text">#FFFFFF</color>
+    <color name="op_amber">#F2A93B</color>
+    <color name="num_bg">#2A2A2A</color>
+    <color name="num_text">#FFFFFF</color>
+    <color name="equals_bg">#F2622A</color>
+    <color name="equals_text">#FFFFFF</color>
+    <color name="rad_pill_text">#1B1B1B</color>
+    <color name="deg_pill_bg">#5C7A38</color>
+    <color name="deg_pill_text">#FFFFFF</color>
+    <color name="screen_bg">#000000</color>
+</resources>
